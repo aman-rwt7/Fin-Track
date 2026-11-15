@@ -126,7 +126,6 @@ npx serve frontend
 ---
 
 ## 🔌 API Reference
-
 | Method | Endpoint                    | Auth | Description              |
 |--------|-----------------------------|------|--------------------------|
 | POST   | /api/auth/register          | ❌   | Create account           |
